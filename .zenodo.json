@@ -1,5 +1,5 @@
 {
-  "title": "MODEL-PROVENANCE-PACK",
+  "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Model Provenance Pack",
   "upload_type": "software",
   "description": "Local repository validation tooling and architecture for explicit model provenance. No domain qualification or release is declared.",
   "creators": [
