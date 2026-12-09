@@ -9,12 +9,12 @@
 # Exact direct tooling; all are development-only, never domain dependencies.
 # mypy follows the shared <2 profile; poetry-core builds the locked REUSE source.
 bandit==1.9.4
-coverage==7.17.3
+coverage==7.17.5
 cyclonedx-bom==7.5.0
 jsonschema==4.26.0
-Markdown==3.11.3
+Markdown==3.11.4
 mkdocs==1.6.1
-mkdocs-material==9.8.1
+mkdocs-material==9.8.2
 mkdocstrings-python==2.0.10
 mypy==1.20.2
 numpydoc==1.11.0
@@ -27,8 +27,8 @@ PyYAML==6.0.3
 reuse==6.2.0
 ruff==0.17.1
 types-jsonschema==4.26.0.20261006
-types-Markdown==3.11.3.20261108
-types-PyYAML==6.0.12.20261113
+types-Markdown==3.11.4.20261128
+types-PyYAML==6.0.12.20261122
 uv==0.13.4
 zizmor==1.31.1
 poetry-core==2.5.0

@@ -17,7 +17,7 @@ from mpp_validation.inputs import read_file, read_json
 from mpp_validation.report import Finding, Refusal, Report
 from mpp_validation.yaml_input import read_yaml
 
-POLICY_SHA256 = "75bd139b4ceae355b00643fa8ee4a0faa84e11a025c1b24fb2250d9c509b02e2"
+POLICY_SHA256 = "24f5d9778455260842ac7a201576438270cbd1ab60a84daf1d3db8e33c0d2005"
 
 
 def _mapping(value: object) -> dict[str, object]:
