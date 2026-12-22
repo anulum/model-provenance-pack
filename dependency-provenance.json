@@ -1,7 +1,7 @@
 {
   "observed_utc": "2026-12-22T10:30:01.482565+00:00",
   "scope": "development tooling only; no domain runtime dependencies",
-  "python_version": "3.13.16",
+  "python_version": "3.13.18",
   "lock_sha256": "4acc5fe46010eed44d7dc0fc10503bd8a84e011684922cb0f400b76e553cb519",
   "artifact_semantics": "Hash-locked current-platform compatible wheel and source release candidates are distinct from observed installed METADATA and RECORD identities. Other-platform hashes remain in the complete lock. Installed identity alone does not assert a fresh compressed-wheel download or source rebuild.",
   "packages": [
