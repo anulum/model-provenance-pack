@@ -17,7 +17,7 @@ from mpp_validation.inputs import read_file, read_json
 from mpp_validation.report import Finding, Refusal, Report
 from mpp_validation.yaml_input import read_yaml
 
-POLICY_SHA256 = "f53bf92db833839d20bc37316f968a1b1125fbde1db060e92e0a0646f45a4dab"
+POLICY_SHA256 = "d791e130bb3532530818845cf0b0c6cf4dfdd8ef7736d752c8d7848184205af3"
 UPLOAD_PAGES = "actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf"
 DEPLOY_PAGES = "actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346"
 #: The one job that publishes, exactly as reviewed: after the required gate, for a push to main only.
