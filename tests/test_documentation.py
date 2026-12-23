@@ -27,10 +27,15 @@ from tests.native_process import CHILD_SECONDS, run_isolated
 
 REPOSITORY = Path(__file__).resolve().parents[1]
 ARCHIVE_DOI = "10.5281/zenodo.24990528"
+SITE_PATH = "/model-provenance-pack/"
 
 
 def test_actual_strict_native_documentation_through_cli() -> None:
-    """Render actual API documentation and inspect the native generated pages."""
+    """Render actual API documentation and inspect the native generated pages.
+
+    The pages are published below a path of their host. The site map and the page for a missing
+    address need that path, and no page asks another host for its fonts.
+    """
     result = subprocess.run(
         [
             sys.executable,
@@ -47,7 +52,15 @@ def test_actual_strict_native_documentation_through_cli() -> None:
     )
     assert result.returncode == 0, result.stdout
     assert json.loads(result.stdout)["reasons"] == []
-    assert (REPOSITORY / ".tool-cache/site/validation-tooling/index.html").is_file()
+    site = REPOSITORY / ".tool-cache/site"
+    page = (site / "validation-tooling/index.html").read_text(encoding="utf-8")
+    missing = (site / "404.html").read_text(encoding="utf-8")
+    address = f"<loc>https://anulum.github.io{SITE_PATH}validation-tooling/</loc>"
+    assert address in (site / "sitemap.xml").read_text(encoding="utf-8")
+    assert f'href="{SITE_PATH}assets/stylesheets/main.' in missing
+    for text in (page, missing):
+        assert "fonts.googleapis.com" not in text
+        assert "fonts.gstatic.com" not in text
 
 
 def test_actual_rendered_links_and_invisible_notice(tmp_path: Path) -> None:

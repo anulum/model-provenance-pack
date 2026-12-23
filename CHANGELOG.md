@@ -35,3 +35,4 @@ MODEL-PROVENANCE-PACK — repository governance and provenance
 - The dependency receipt lists only the source archives and the linux-x86_64 files, as it states. Twelve packages also listed files for other platforms. The dependency check now refuses such entries; the lock keeps the hashes of every platform.
 - The dependency chain is up to date: the development lock moves pygments to 2.21.1. The dependency receipt records what moved, and every pinned digest follows the changed files.
 - The README, `PRACTICES.md` and `COMPLIANCE.md` state that the author reviews every change; they no longer promise an independent reader.
+- The published pages know their address: the site map lists them, and the page for a missing address finds its styles. The pages use the fonts of the reader's system and ask no other host for fonts.
