@@ -34,3 +34,4 @@ MODEL-PROVENANCE-PACK — repository governance and provenance
 - The tests give their child processes 120 seconds, so a busy machine no longer fails them.
 - The dependency receipt lists only the source archives and the linux-x86_64 files, as it states. Twelve packages also listed files for other platforms. The dependency check now refuses such entries; the lock keeps the hashes of every platform.
 - The dependency chain is up to date: the development lock moves pygments to 2.21.1. The dependency receipt records what moved, and every pinned digest follows the changed files.
+- The README, `PRACTICES.md` and `COMPLIANCE.md` state that the author reviews every change; they no longer promise an independent reader.
