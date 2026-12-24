@@ -17,7 +17,7 @@ from mpp_validation.inputs import read_file, read_json
 from mpp_validation.report import Finding, Refusal, Report
 
 # Reviewed independently of the descriptor. Policy updates require code review.
-SCHEMA_SHA256 = "49e98f950c46261b904e31dc1e608d4027fc280a84fa1f74bdc9eaef6a8c3e0d"
+SCHEMA_SHA256 = "e634dbfaa8e1714e5d324103772d1bd4a78fead5f99db4c53d383d76e7fc1ac5"
 SCHEMA_PATH = "schemas/repository-domain.schema.json"
 METADATA_PATH = "repository-domain.json"
 
