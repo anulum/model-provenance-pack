@@ -1,8 +1,8 @@
 {
-  "observed_utc": "2026-12-26T11:06:42.379639+00:00",
+  "observed_utc": "2026-12-26T18:44:32.441738+00:00",
   "scope": "development tooling only; no domain runtime dependencies",
   "python_version": "3.13.18",
-  "lock_sha256": "25b95081feb691d85509f92f099a0c1c3304c9e7bfe294ca9f530397fa30431d",
+  "lock_sha256": "6aef29f5a16870274b358d04fb18cd3d34f7b709a64993358ba1e923e2d240a7",
   "artifact_semantics": "Hash-locked current-platform compatible wheel and source release candidates are distinct from observed installed METADATA and RECORD identities. Other-platform hashes remain in the complete lock. Installed identity alone does not assert a fresh compressed-wheel download or source rebuild.",
   "packages": [
     {
@@ -1177,31 +1177,31 @@
     },
     {
       "name": "imagesize",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "role": "transitive development dependency",
-      "metadata_source": "https://pypi.org/pypi/imagesize/2.0.1/json",
-      "metadata_sha256": "eded5ee1284519a4977ab73802efb9f5c732ff595abdb8a41fe73e6967070daf",
-      "record_sha256": "0824e4de8ce11fe42248294c830ab8621a3ca4ed4be680ffa02e98746f43fd5f",
+      "metadata_source": "https://pypi.org/pypi/imagesize/2.0.2/json",
+      "metadata_sha256": "8762f5fba37fd35a78946df44febf398d2373d70fa809112c60614f5eeea3b50",
+      "record_sha256": "fa0371501d442ca7f40e5f835d6195d4007d24b2bcbb77ca7437572070365ae5",
       "declared_license_expression": "MIT",
       "declared_license": null,
       "license_classifiers": [],
       "license_evidence": [
         {
-          "path": "imagesize-2.0.1.dist-info/licenses/LICENSE.rst",
+          "path": "imagesize-2.0.2.dist-info/licenses/LICENSE.rst",
           "sha256": "d0659c2767a164c2bf2736ee9f7bb619e0f165c89a962839de53fd5f77f62f4e"
         }
       ],
       "allowed_artifacts": [
         {
-          "filename": "imagesize-2.0.1-py3-none-any.whl",
-          "url": "https://files.pythonhosted.org/packages/01/f9/575c8d760eae1fc99651b7cc5efd96ad5379ca4d6b53750b0fb4fe983f34/imagesize-2.0.1-py3-none-any.whl",
-          "sha256": "ea0c9a0384df69ed86a943a15cde37d0360b82491b3910dc2215e202e62b5b02",
+          "filename": "imagesize-2.0.2-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/be/8a/6fb4f94d59d54be96b336705c5612ec887d623e1f2ceeda4bbf1ebb236bd/imagesize-2.0.2-py3-none-any.whl",
+          "sha256": "773fe3b5e22e47d08165711c7ac7e5d76bb1093d906bfe2e6e4492915085b180",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "imagesize-2.0.1.tar.gz",
-          "url": "https://files.pythonhosted.org/packages/fb/5e/513ff06670c84e7b9887c1fdf61b2d42b4f574a831f2f1d2222023049d8a/imagesize-2.0.1.tar.gz",
-          "sha256": "b2ba6a4dea487a7ebcd53248d3476aca449d30db12a2dde5e0c5ca9624fd77e5",
+          "filename": "imagesize-2.0.2.tar.gz",
+          "url": "https://files.pythonhosted.org/packages/4e/fb/adf4e1fb668393ecc68a7bc6dda026fc9c398aebe9c9f087ef0b30084dba/imagesize-2.0.2.tar.gz",
+          "sha256": "04bb6059acb22cbc4bc4bd6f292bd8ade46cd9fa0aa26095eb94e21611d38196",
           "kind": "sdist"
         }
       ],
