@@ -16,7 +16,7 @@ from typing import cast
 from mpp_validation.inputs import read_file, read_json
 from mpp_validation.report import Finding, Refusal
 
-MAKEFILE_SHA256 = "1a508d37cddffe0ce1424158fd55bdaae6c6e8e36711f990aa5262f189e8bbad"
+MAKEFILE_SHA256 = "1c95a87412d41ee7d6bfae332a45c99186d87dc442d82957c223d680b1bb5832"
 PROVENANCE_SHA256 = "976475e5f320a86de153806cc6574af4a12b1b656b99c2965993d7aa92b51784"
 
 
